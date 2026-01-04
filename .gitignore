@@ -2,3 +2,6 @@ target/
 out/
 .idea/
 .vscode/
+
+Cargo.lock
+develop_scripts/
