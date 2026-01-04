@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "crates/document_models",
+    "crates/profile_models",
+    "crates/signal_models",
+    "crates/scoring_models",
+    "crates/pipeline_runner",
+    "crates/pipeline_configuration",
+    "crates/pipeline_steps",
+    "crates/ats_cli",
+]
+
+resolver = "2"
