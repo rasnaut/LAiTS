@@ -1,5 +1,6 @@
-// Pipeline and job configuration loading (YAML).
+mod pipeline_configuration_error;
 
-pub fn placeholder() {
-    // Intentionally empty
-}
+pub use pipeline_configuration_error::{
+    PipelineConfigurationError,
+    PipelineConfigurationResult,
+};

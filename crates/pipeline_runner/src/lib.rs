@@ -1,5 +1,6 @@
-// Pipeline runner and execution infrastructure.
+mod pipeline_runner_error;
 
-pub fn placeholder() {
-    // Intentionally empty
-}
+pub use pipeline_runner_error::{
+    PipelineRunnerError, 
+    PipelineRunnerResult
+};
