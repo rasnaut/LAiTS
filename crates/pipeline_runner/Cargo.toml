@@ -5,3 +5,8 @@ edition = "2021"
 
 [dependencies]
 thiserror = "2"
+
+document_models = { path = "../document_models" }
+profile_models = { path = "../profile_models" }
+signal_models = { path = "../signal_models" }
+scoring_models = { path = "../scoring_models" }

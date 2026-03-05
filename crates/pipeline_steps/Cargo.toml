@@ -4,3 +4,9 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+pipeline_runner = { path = "../pipeline_runner" }
+
+document_models = { path = "../document_models" }
+profile_models = { path = "../profile_models" }
+signal_models = { path = "../signal_models" }
+scoring_models = { path = "../scoring_models" }

@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+pipeline_runner = { path = "../pipeline_runner" }
+pipeline_configuration = { path = "../pipeline_configuration" }
+pipeline_steps = { path = "../pipeline_steps" }
