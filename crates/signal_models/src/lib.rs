@@ -1,5 +1,14 @@
-// Domain models representing detected signals and evidence.
+use serde::{Deserialize, Serialize};
 
-pub fn placeholder() {
-    // Intentionally empty
+/// A collection of detected signals.
+/// Stage 0 placeholder type.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DetectedSignals {
+    pub signals: Vec<DetectedSignal>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct DetectedSignal {
+    pub kind: String,
+    pub value: String,
 }

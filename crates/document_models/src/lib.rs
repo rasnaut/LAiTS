@@ -1,6 +1,8 @@
-// Domain models representing a parsed input document.
-// Implementation will follow in stage 0.1.
+use serde::{Deserialize, Serialize};
 
-pub fn placeholder() {
-    // Intentionally empty
+/// A parsed input document.
+/// Stage 0 placeholder type: content and structure will be added later.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ParsedDocument {
+    pub text: String,
 }
